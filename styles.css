@@ -1,0 +1,46 @@
+/* OPUSPELLE — Espresso / Cognac / Cream */
+:root {
+  --espresso: #2b211a;
+  --cognac: #a67c52;
+  --cream: #f7f1e8;
+  --ink: #2b211a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+.page { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; text-align: center; }
+.mark {
+  width: 96px; height: 96px; margin: 0 auto 8px;
+  border: 3px solid #5b2304; border-radius: 50%;
+  color: #5b2304; font-size: 64px; line-height: 88px; font-weight: bold;
+}
+.wordmark { margin: 0; font-size: 42px; letter-spacing: 0.35em; text-indent: 0.35em; }
+.tagline { margin: 8px 0 0; font-size: 20px; font-style: italic; color: var(--cognac); }
+.intro { margin: 24px 0 0; font-size: 17px; }
+.countdown { margin: 40px 0; padding: 20px; border-top: 1px dashed var(--cognac); border-bottom: 1px dashed var(--cognac); }
+.countdown-label { margin: 0; text-transform: uppercase; letter-spacing: 0.15em; font-size: 13px; }
+.countdown-time { margin: 4px 0 0; font-size: 28px; }
+.countdown-time span { color: var(--cognac); font-weight: bold; }
+.pieces h2, .join h2 { font-size: 24px; margin: 40px 0 16px; }
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 560px) { .cards { grid-template-columns: 1fr; } }
+.card { border: 1px solid var(--cognac); border-radius: 4px; padding: 20px; text-align: left; background: #fffdf9; }
+.card h3 { margin: 0 0 8px; font-size: 18px; }
+.card p { margin: 0 0 8px; font-size: 15px; }
+.card .note { color: var(--cognac); font-style: italic; }
+.join p { font-size: 16px; }
+form { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+input[type="email"] { padding: 12px 14px; font-size: 16px; border: 1px solid var(--espresso); border-radius: 4px; min-width: 240px; background: #fff; }
+button { padding: 12px 20px; font-size: 16px; background: var(--espresso); color: var(--cream); border: none; border-radius: 4px; cursor: pointer; }
+button:hover { background: var(--cognac); }
+.fineprint { font-size: 13px; color: #6b5d4f; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.footer { margin-top: 56px; border-top: 1px solid var(--cognac); padding-top: 24px; font-size: 14px; }
+.proof { letter-spacing: 0.05em; }
+.social a, .contact a { color: var(--cognac); text-decoration: none; margin: 0 8px; }
+.social a:hover, .contact a:hover { text-decoration: underline; }

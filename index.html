@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OPUSPELLE — Handcrafted Leather Goods</title>
+<meta name="description" content="OPUSPELLE — handcrafted leather goods, made from 100% leather. Made in Bangladesh. Completely handcrafted. Based in New York. Launching January 1, 2027.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <div class="mark" aria-hidden="true">O</div>
+    <h1 class="wordmark">OPUSPELLE</h1>
+    <p class="tagline">Stitched by hand. Made to be carried for years.</p>
+    <p class="intro">Handcrafted leather goods, made from 100% leather.<br>Made in Bangladesh. Completely handcrafted. Based in New York.</p>
+  </header>
+
+  <section class="countdown" aria-label="Countdown to launch">
+    <p class="countdown-label">Launching January 1, 2027 in</p>
+    <p class="countdown-time"><span id="days">–</span> days</p>
+  </section>
+
+  <section class="pieces">
+    <h2>The first pieces</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Leather Card Holder</h3>
+        <p>The hero. Stitched by hand, made to be carried every day.</p>
+        <p class="note">First 100 numbered — the Founding 100.</p>
+      </article>
+      <article class="card">
+        <h3>Laptop Sleeve</h3>
+        <p>For the desk, for work, for travel. Leather that ages with you.</p>
+        <p class="note">Coming with the launch collection.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="join">
+    <h2>Join the list</h2>
+    <p>Early access, launch drops and letters from the workbench. No discount bribe — just first in line.</p>
+    <form id="signup" action="#">
+      <label class="visually-hidden" for="email">Email address</label>
+      <input id="email" name="email" type="email" placeholder="Your email address" required>
+      <button type="submit">Join the Founding 100 list</button>
+    </form>
+    <p class="fineprint">Your email opens a message to opuspelle@gmail.com — we will add you by hand until the store is live.</p>
+  </section>
+
+  <footer class="footer">
+    <p class="proof">100% Leather &nbsp;·&nbsp; Completely Handcrafted &nbsp;·&nbsp; Made in Bangladesh &nbsp;·&nbsp; Based in New York</p>
+    <nav class="social">
+      <a href="https://www.facebook.com/profile.php?id=61596831811373">Facebook</a>
+      <a href="https://www.instagram.com/shop_opuspelle/">Instagram</a>
+      <a href="https://www.pinterest.com/opuspelle/">Pinterest</a>
+    </nav>
+    <p class="contact">Enquiries: <a href="mailto:opuspelle@gmail.com">opuspelle@gmail.com</a> &nbsp;·&nbsp; +1 347 420 4631</p>
+  </footer>
+</main>
+<script>
+  var launch = new Date("2027-01-01T00:00:00-05:00").getTime();
+  var now = Date.now();
+  var days = Math.max(0, Math.ceil((launch - now) / (1000 * 60 * 60 * 24)));
+  document.getElementById("days").textContent = days;
+  document.getElementById("signup").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var email = document.getElementById("email").value;
+    window.location.href = "mailto:opuspelle@gmail.com?subject=" + encodeURIComponent("Join the Founding 100 list") + "&body=" + encodeURIComponent("Please add me to the OPUSPELLE launch list.\n\nMy email: " + email);
+  });
+</script>
+</body>
+</html>

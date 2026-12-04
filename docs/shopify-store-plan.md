@@ -1,6 +1,6 @@
 # OPUSPELLE — Shopify Store Plan: The Workbench Store
 
-> Status, updated December 2, 2026: catalogue CONFIRMED as card holder (hero) + laptop sleeve. Founding 100 APPROVED. Real products not ready yet, so product photography is on hold. Prices still to be set after import/tariff costing and packaging quotes. Store design direction: clean, product-first, in the style of Den Raven Leather.
+> Status, updated December 2, 2026: catalogue CONFIRMED as card holder (hero) + laptop sleeve. 10 exclusive APPROVED. Real products not ready yet, so product photography is on hold. Prices still to be set after import/tariff costing and packaging quotes. Store design direction: clean, product-first, in the style of Den Raven Leather.
 
 Launch: **January 1, 2027** — opuspelle.com
 
@@ -45,7 +45,7 @@ Plus trust pages: shipping and delivery, returns and repairs, leather care, FAQ,
 6. **Patina Promise** — “Leather that looks better in year three than day one.” Before-and-after care story.
 7. **Join the List** — email signup: early access, launch drops and workbench letters.
 
-**Before launch — the Coming Soon homepage:** logo, making video, countdown to January 1, email capture for the Founding 100, links to Instagram @shop_opuspelle and Pinterest @opuspelle.
+**Before launch — the Coming Soon homepage:** logo, making video, countdown to January 1, email capture for the 10 exclusive launch pieces, links to Instagram @shop_opuspelle and Pinterest @opuspelle.
 
 ## 05. Product pages — prove the hands before you ask for money
 
@@ -56,7 +56,7 @@ Gallery in order: hero in hand, making video (20–30 sec), stitching and edge c
 - **Maker’s Mark option:** debossed initials, chosen on the product page (decision still open).
 - **Care in 30 seconds:** keep dry, condition occasionally, store in its box — plus the full care guide.
 - **Trust under the button:** shipping note, returns and repairs note, “Questions? opuspelle@gmail.com”.
-- **Reviews with photos:** on from day one; Founding 100 buyers are invited by name in the thank-you email to be the first reviewers.
+- **Reviews with photos:** on from day one; the first 10 buyers are invited, by name in the thank-you email, to be the first reviewers.
 
 Copy formula: sentence 1 — what it is and who it is for. Sentence 2 — the leather and the handwork. Sentence 3 — how it carries day to day. Then bullets for size, capacity and care. Short, plain, no hype words. Concept visuals stay on social teasers — never on a buy page.
 
@@ -66,7 +66,7 @@ Launch narrow. Launch unforgettable.
 
 | Piece | Role at launch |
 |---|---|
-| **Card holder — the Hero** | First seller, lowest hesitation, the piece in every Reel. Numbered Founding 100 edition, stitch-count story, rigid box with debossed lid. |
+| **Card holder — the Hero** | First seller, lowest hesitation, the piece in every Reel. Numbered 10-exclusive edition (10 pieces, never again), stitch-count story, rigid box with debossed lid. |
 | **Laptop sleeve** | The step-up piece: for the desk, for work, for travel. Weighted-lid / no-zip construction, patina story. |
 
 Prices: **to be confirmed** after import, tariff and packaging costs are counted. Market research suggests the card holder around $49–59 as a first seller — an estimate to test, not a set price.
@@ -75,7 +75,7 @@ Prices: **to be confirmed** after import, tariff and packaging costs are counted
 
 1. **The Stitch Counter** — “Stitches sewn by hand so far”, updated weekly from the workbench.
 2. **Maker’s Mark** — optional debossed initials on the piece, small upcharge once priced (decision still open).
-3. **The Founding 100** — APPROVED. The first 100 card holders are numbered, recorded on a Founding wall page in the store, and sent with a signed thank-you card.
+3. **The 10 Exclusive** — APPROVED. The first 10 card holders are numbered, recorded on a 10-exclusive wall page in the store, and sent with a signed thank-you card.
 4. **Patina Promise** — send a photo of your piece at 6 and 12 months, join the Patina Gallery, get care advice for life.
 5. **From the Workbench** — every order ships in the rigid box with tissue and a card telling the stitch story of that piece; post-purchase emails: Day 0 thank-you with the making video, Day 7 care tips, Day 30 patina invitation.
 
@@ -84,7 +84,7 @@ Prices: **to be confirmed** after import, tariff and packaging costs are counted
 Shoot once, publish five times: one making video becomes a Reel, a TikTok, a Pinterest Pin, a product-page video and an email.
 
 - **Act 1 — Tease (December):** Coming Soon homepage live, countdown running, daily making Reels, email signups.
-- **Act 2 — Founding 100 (launch week):** email list gets first access on Jan 1. Numbered card holders, launch Reel on all five Pages, Pinterest board goes shopping-ready.
+- **Act 2 — The 10 Exclusive (launch week):** email list gets first access on Jan 1. Numbered card holders, launch Reel on all five Pages, Pinterest board goes shopping-ready.
 - **Act 3 — Open Doors (January–March):** weekly rhythm — one Reel a day in launch week, Journal twice a month, workbench letter and patina photos start the flywheel.
 
 ## 09. Domain, tech and roadmap
@@ -97,7 +97,7 @@ Shoot once, publish five times: one making video becomes a Reel, a TikTok, a Pin
 
 Launch-quarter budget on file: $1,800 lean / $5,000 standard overall. Protect the essentials first: Shopify, domain, photography, packaging, then a small launch-ad test.
 
-First-90-days measures: waitlist emails before Jan 1, conversion rate, hero product share (card holder leading = restock signal), first 10 reviews from the Founding 100, return/repair requests low and answered personally.
+First-90-days measures: waitlist emails before Jan 1, conversion rate, hero product share (card holder leading = restock signal), reviews from the 10 exclusive buyers, return/repair requests low and answered personally.
 
 **Decisions still open:** Maker’s Mark debossed initials (offer or not); real prices (after costing); product photography timing (products not ready yet).
 
